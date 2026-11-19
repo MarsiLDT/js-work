@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>TS-06. Каталог товаров</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 12px;
+        }
+
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            font-family: monospace;
+        }
+
+        .buttons {
+            margin: 8px 0;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        #message {
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+        }
+
+        #message.success {
+            border-color: green;
+            color: green;
+        }
+
+        #message.error {
+            border-color: red;
+            color: red;
+        }
+
+        #message.info {
+            border-color: #888;
+            color: #333;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+<h1>Каталог товаров</h1>
+
+<p>Вставьте JSON-массив товаров и нажмите «Импортировать».</p>
+
+<textarea
+        id="jsonInput"
+        rows="10"
+        placeholder='[{"id":1,"name":"Мышь","price":1500,"available":true}]'
+></textarea>
+
+<div class="buttons">
+    <button id="importBtn">Импортировать</button>
+    <button id="saveBtn">Сохранить в localStorage</button>
+    <button id="loadBtn">Загрузить из localStorage</button>
+    <button id="clearBtn">Очистить список</button>
+    <button id="sampleBtn">Вставить пример</button>
+</div>
+
+<div id="message" class="info">...</div>
+
+<h2>Проверенные товары</h2>
+<ul id="productList"></ul>
+
+<script src="dist/app.js"></script>
+</body>
+</html>
