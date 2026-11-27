@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+</head>
+<body>
+<h1>Каталог товаров</h1>
+
+<form id="product-form">
+    <p>
+        <label for="name">Название</label><br>
+        <input id="name" name="name" type="text" required minlength="2" maxlength="60">
+    </p>
+    <p>
+        <label for="category">Категория</label><br>
+        <select id="category" name="category" required>
+            <option value="">Выберите категорию</option>
+            <option value="Электроника">Электроника</option>
+            <option value="Бытовая техника">Бытовая техника</option>
+            <option value="Аксессуары">Аксессуары</option>
+        </select>
+    </p>
+    <p>
+        <label for="price">Цена</label><br>
+        <input id="price" name="price" type="number" required min="0.01" step="0.01">
+    </p>
+    <p>
+        <label for="quantity">Количество</label><br>
+        <input id="quantity" name="quantity" type="number" required min="1" step="1" value="1">
+    </p>
+    <p>
+        <input id="featured" name="featured" type="checkbox">
+        <label for="featured">Рекомендуемый товар</label>
+    </p>
+    <button type="submit">Добавить товар</button>
+</form>
+
+<h2>Список товаров</h2>
+<ul id="product-list"></ul>
+<p>Общая стоимость: <output id="total">0.00 ₽</output></p>
+
+<script type="module" src="dist/app.js"></script>
+</body>
+</html>
