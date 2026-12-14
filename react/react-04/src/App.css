@@ -1,0 +1,353 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  margin: 0;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  font-size: 15px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #444;
+}
+
+.nav a:hover {
+  color: #000;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.hero {
+  padding: 32px 0 24px;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+}
+
+.hero p {
+  margin: 0 0 8px;
+  color: #444;
+}
+
+.hero-date {
+  font-weight: 600;
+  color: #222;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+.section {
+  padding: 24px 0;
+  border-top: 1px solid #e2e2e2;
+}
+
+.section h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.event-card {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-date {
+  font-size: 14px;
+  color: #777;
+}
+
+.event-card h3 {
+  margin: 4px 0 6px;
+  font-size: 17px;
+}
+
+.event-location {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #666;
+}
+
+.event-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.event-actions button,
+.btn-group button,
+.available-places button,
+.saved-places li button {
+  padding: 4px 10px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+}
+
+.event-actions button:hover,
+.btn-group button:hover,
+.available-places button:hover,
+.saved-places li button:hover {
+  background: #eee;
+}
+
+.event-description {
+  margin: 0 0 12px;
+  color: #555;
+}
+
+.status {
+  display: inline-block;
+  margin: 0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.status--open {
+  background: #e6f4ea;
+  color: #2e6b3e;
+}
+
+.status--closed {
+  background: #f0f0f0;
+  color: #777;
+}
+
+.visit-counter p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.available-places {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.saved-places ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saved-places li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 350px;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 4px;
+}
+
+.venue-list {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  color: #444;
+}
+
+.footer {
+  background: #fff;
+  border-top: 1px solid #ddd;
+  padding: 24px 20px;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.footer p {
+  margin: 0 0 6px;
+  color: #555;
+}
+
+@media (max-width: 700px) {
+  .event-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.registration-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-group fieldset {
+  border: 1px solid #e2e2e2;
+  padding: 12px;
+  border-radius: 4px;
+  display: flex;
+  gap: 16px;
+}
+
+.form-group legend {
+  font-size: 14px;
+  padding: 0 4px;
+}
+
+.checkbox-group label,
+.form-group label input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-error {
+  color: #d32f2f;
+  background: #fde8e8;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.submit-btn {
+  padding: 10px 16px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.submit-btn:hover {
+  background: #000;
+}
+
+.registrations-box {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.registrations-box h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+}
+
+.registration-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.registration-list li {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.registration-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .registration-layout {
+    grid-template-columns: 1fr;
+  }
+}
